@@ -104,9 +104,8 @@ Ensure you have the following installed:
 
 2. **Build the Kotlin desktop application:**
    ```sh
-./gradlew build
+   ./gradlew build
 
 3. **Run the application:**
-
-```sh
-./gradlew run
+    ```sh
+    ./gradlew run
