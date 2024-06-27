@@ -47,10 +47,14 @@ Additionally, LeafLink features an air quality meter and provides information ab
 ### Website
 - **Frontend**: Vite
 - **Backend**: Express + node.js
+- **Database**: MongoDB
 
-### Database Manager
-- **Database**: SQLite
-- **Database Management**: Efficiently manage the database using Kotlin Compose for Desktop
+### Database Manager App
+- **GUI**: The desktop application's GUI is implemented using Jetpack Compose, providing a modern and responsive user interface.
+- **Connection**: The connection between the desktop app and the website or backend is managed using the OkHttp library in Kotlin, ensuring efficient and reliable HTTP communication.
+- **Scraping**: skrape{it} - Used to scrape air quality and pollen data.
 
 ### Domain-Specific Language
-- **Scraping**: skrape{it} - Use skrape{it} to scrape air quality data
+
+# Installation Guide
+
