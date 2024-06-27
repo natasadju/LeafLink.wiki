@@ -26,24 +26,31 @@ Additionally, LeafLink features an air quality meter and provides information ab
 2. **Event Organization**
    - **Event Creation**: Organize events like park clean-ups.
 
-3. **Event Notifications**
-   - **Proximity Notifications**: Receive notifications about nearby events.
-
-4. **Event Attendance**
-   - **Event RSVP**: Indicate interest and commitment to events.
-
-5. **Collaboration and Social Networking**
-   - **Friend Management**: Add friends and collaborate on event tasks.
-   - **User Profiles**: View profiles and statistics of other users.
-
-6. **Event Media Sharing**
+3. **Event Media Sharing**
    - **Image Sharing**: Post and view pictures from events.
 
-7. **Air Quality and Pollen Data Integration**
+4. **Air Quality and Pollen Data Integration**
    - **Air Quality Information**: Access real-time air quality data.
    - **Pollen Information**: Access real-time pollen levels in the air.
    - **Graphical Data Representation**: View graphs showing changes in air quality and pollen levels over time.
 
-8. **Kotlin Compose for Desktop Database Management**
+5. **Kotlin Compose for Desktop Database Management**
    - **Database Management**: Efficiently manage the database.
    - **Data Scraping**: Use skrape{it} to scrape air quality data.
+
+
+# Technologies Used
+
+- **Project Managment**: Jira
+- **Version Control**: GitHub
+
+### Website
+- **Frontend**: Vite
+- **Backend**: Express + node.js
+
+### Database Manager
+- **Database**: SQLite
+- **Database Management**: Efficiently manage the database using Kotlin Compose for Desktop
+
+### Domain-Specific Language
+- **Scraping**: skrape{it} - Use skrape{it} to scrape air quality data
