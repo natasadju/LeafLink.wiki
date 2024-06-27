@@ -77,3 +77,36 @@ Ensure you have the following installed:
 2. **Install dependencies:**
    ```sh
    npm install
+3. **Set up environment variables:**
+   Create a .env file in the backend directory and add your configuration:
+   ```sh
+    PORT=5000
+    MONGODB_URI=your_mongodb_uri
+4. **Start the backend server:**
+    npm start
+
+### Frontend setup
+
+1. **Navigate to the frontend directory:**
+      ```sh
+      cd ../frontend
+2. **Install dependencies:**
+   ```sh
+   npm install
+3. **Start the backend server:**
+    npm run dev
+
+### Database Manager App Setup
+
+1. **Navigate to the database-manager directory:**
+   ```sh
+   cd ../database-manager
+
+2. **Build the Kotlin desktop application:**
+   ```sh
+./gradlew build
+
+3. **Run the application:**
+
+```sh
+./gradlew run
