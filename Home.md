@@ -56,8 +56,6 @@ Additionally, LeafLink features an air quality meter and provides information ab
 
 # Installation Guide
 
-# Installation Guide
-
 To set up LeafLink on your local machine, follow these steps:
 
 ## Prerequisites
@@ -71,8 +69,8 @@ Ensure you have the following installed:
 
 1. **Clone the repository:**
    ```sh
-   git clone https://github.com/yourusername/leaflink.git
-   cd leaflink/backend
+   git clone https://github.com/natasadju/LeafLink.git
+   cd LeafLink/backend
 
 2. **Install dependencies:**
    ```sh
@@ -83,6 +81,7 @@ Ensure you have the following installed:
     PORT=5000
     MONGODB_URI=your_mongodb_uri
 4. **Start the backend server:**
+   ```sh
     npm start
 
 ### Frontend setup
@@ -94,6 +93,7 @@ Ensure you have the following installed:
    ```sh
    npm install
 3. **Start the backend server:**
+   ```sh
     npm run dev
 
 ### Database Manager App Setup
