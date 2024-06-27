@@ -6,9 +6,7 @@
 - [Technologies Used](#technologies-used)
 - [Installation Guide](#installation-guide)
 - [Usage Instructions](#usage-instructions)
-- [Adding Parks Tutorial](#adding-parks-tutorial)
 - [Contributing](#contributing)
-- [FAQs](#faqs)
 - [Contact](#contact)
 
 # Project Overview
