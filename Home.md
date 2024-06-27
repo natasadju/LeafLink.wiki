@@ -56,3 +56,24 @@ Additionally, LeafLink features an air quality meter and provides information ab
 
 # Installation Guide
 
+# Installation Guide
+
+To set up LeafLink on your local machine, follow these steps:
+
+## Prerequisites
+
+Ensure you have the following installed:
+- Node.js and npm
+- MongoDB
+- Java Development Kit (JDK) for running Kotlin
+
+### Backend Setup
+
+1. **Clone the repository:**
+   ```sh
+   git clone https://github.com/yourusername/leaflink.git
+   cd leaflink/backend
+
+2. **Install dependencies:**
+   ```sh
+   npm install
