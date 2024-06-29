@@ -35,15 +35,19 @@ Additionally, LeafLink features an air quality meter and provides information ab
    - **Database Management**: Efficiently manage the database.
    - **Data Scraping**: Use skrape{it} to scrape air quality data.
 
+6. **Web Accessibility**
+   - **Web Access**: The site can be accessed through the web due to Azure hosting.
+
+7. **Continuous Integration**
+   - **CI/CD**: Continuous integration with GitHub Workflow ensures that Docker images are built on every commit to the main branch.
 
 # Technologies Used
-
-### Project Management and Hosting
 
 - **Project Management**: Jira
 - **Version Control**: GitHub
 - **Hosting**: Azure
 - **Containerization**: Docker, DockerHub
+- **CI/CD**: GitHub Workflow
 
 ### Website
 - **Frontend**: Vite
@@ -51,7 +55,6 @@ Additionally, LeafLink features an air quality meter and provides information ab
 - **Database**: MongoDB
 
 ### Database Manager App
-The whole app is done in Kotlin with the use of these tools and libraries: 
 - **GUI**: The desktop application's GUI is implemented using Jetpack Compose, providing a modern and responsive user interface.
 - **Connection**: The connection between the desktop app and the website or backend is managed using the OkHttp library in Kotlin, ensuring efficient and reliable HTTP communication.
 - **Scraping**: skrape{it} - Used to scrape air quality and pollen data.
