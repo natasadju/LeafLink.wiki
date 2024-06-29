@@ -1,6 +1,3 @@
-Welcome to LeafLink Wiki! 
-
-
 Welcome to the LeafLink project documentation. This wiki serves as a comprehensive guide to understanding and working with LeafLink, covering its project overview, features, technologies used, installation guide, usage instructions, and contact information. Whether you're a developer, contributor, or simply curious about LeafLink, this documentation will provide you with the necessary information to navigate and contribute to the project effectively.
 
 ## Table of Contents
