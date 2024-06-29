@@ -51,3 +51,15 @@ The Desktop Database Management App is an essential component of the LeafLink pl
 
 This app not only streamlines database management but also ensures that users can easily maintain and utilize their data effectively, supporting the overall functionality of the LeafLink platform.
 
+#### LeafDSL
+
+- 1. In the LeafDSL folder there is a test.txt file in which you can put in your code that is in the LeafDSL grammar.
+- 2. The input is being processed by running the program from the environment by running the Main.kt file.
+- 3. The result (which is the input, that has been processed into GeoJSON format) is printed into the console.
+- 4. To be able to check for nearby parks based on your location, input this into the test.txt file:
+ “marker "u" = (x, y)
+ foreach "x" near "u" {
+ find "x" 
+ } “ where x and y in the brackets are your longitude and latitude.
+
+
