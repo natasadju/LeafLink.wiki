@@ -1,9 +1,9 @@
 # Welcome to LeafLink Wiki
 
 ## Table of Contents
-- [Project Overview](project-overview.md)
-- [Features](features.md)
-- [Technologies Used](technologies-used.md)
-- [Installation Guide](installation-guide.md)
-- [Usage Instructions](usage-instructions.md)
-- [Contact](contact.md)
+- [Project Overview](Project-Overview.md)
+- [Features](Features.md)
+- [Technologies Used](Technologies-Used.md)
+- [Installation Guide](Installation-Guide.md)
+- [Usage Instructions](Usage-Instructions.md)
+- [Contact](Contact.md)
