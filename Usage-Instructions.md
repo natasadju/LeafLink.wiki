@@ -1,5 +1,3 @@
-# Usage Instructions
-
 This guide provides detailed steps on how to use the LeafLink platform, including the website, the desktop database management app, and the domain-specific language, LeafDSL.
 
 ## Accessing the LeafLink Website
