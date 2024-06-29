@@ -53,3 +53,15 @@ Ensure you have the following installed:
     ./gradlew run
 
 ### Domain Specific Language
+
+1. **Navigate to the LeafDSL directory:**
+   ```sh
+   cd ../LeafDSL
+
+2. **Build the Kotlin desktop application:**
+   ```sh
+   ./gradlew build
+
+3. **Run the application:**
+    ```sh
+    ./gradlew run
