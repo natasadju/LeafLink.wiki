@@ -1,4 +1,4 @@
-# Welcome to LeafLink Wiki
+Welcome to LeafLink Wiki!
 
 ## Table of Contents
 - [Project Overview](./Project-Overview)
