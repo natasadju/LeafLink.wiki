@@ -1,4 +1,4 @@
-- [Home](Home.md)
+- [Home](./Home)
 - [Project Overview](./Project-Overview)
 - [Features](./Features)
 - [Technologies Used](./Technologies-Used)
