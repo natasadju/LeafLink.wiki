@@ -51,3 +51,5 @@ Ensure you have the following installed:
 3. **Run the application:**
     ```sh
     ./gradlew run
+
+### Domain Specific Language
