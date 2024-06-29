@@ -1,5 +1,3 @@
-# Project Overview
-
 **LeafLink** is an innovative platform designed to enhance community engagement and environmental awareness by facilitating participation in green activities in Maribor. The platform serves as a bridge, connecting individuals with opportunities to contribute positively to their local environment through various activities.
 
 ## Core Features
