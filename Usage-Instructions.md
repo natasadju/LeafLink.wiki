@@ -9,7 +9,6 @@ This guide provides detailed steps on how to use the LeafLink platform, includin
 2. **Create an account**: Click on the 'Sign Up' button and follow the prompts to register. You will need to provide some basic information such as your name, email address, and a password.
 3. **Log in**: If you already have an account, click on 'Log In' and enter your credentials to access the platform.
 
-
   ![Log In/Sign Up GIF](https://i.imgur.com/tVroUek.gif)
 
 
@@ -34,6 +33,7 @@ The Desktop Database Management App is an essential component of the LeafLink pl
 
 #### View Database Models
 - **Overview**: This feature allows users to view all the models stored in the database, providing a complete picture of the data in the database.
+
   ![View Database Models GIF](https://i.imgur.com/0eVjmyl.gif)
 
 #### Editable Data Interface
