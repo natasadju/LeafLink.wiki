@@ -17,3 +17,5 @@
 - **Scraping**: skrape{it} - Used to scrape air quality and pollen data.
 
 ### Domain-Specific Language
+- **GeoJSON**: The application turns the LeafDSL grammar into a GeoJSON format thanks to the technology of Kotlin JSON serialization.
+- **Connection**: The connection between the app and the website or backend is managed using the OkHttp library in Kotlin.
