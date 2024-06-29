@@ -110,6 +110,8 @@ Ensure you have the following installed:
     ./gradlew run
 
 
+# Usage Instructions
+
 # Contact
 
 If you have any questions, feedback, or need assistance, please feel free to reach out to us. We're here to help!
