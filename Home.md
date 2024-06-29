@@ -6,7 +6,6 @@
 - [Technologies Used](#technologies-used)
 - [Installation Guide](#installation-guide)
 - [Usage Instructions](#usage-instructions)
-- [Contributing](#contributing)
 - [Contact](#contact)
 
 # Project Overview
@@ -109,3 +108,23 @@ Ensure you have the following installed:
 3. **Run the application:**
     ```sh
     ./gradlew run
+
+
+# Contact
+
+If you have any questions, feedback, or need assistance, please feel free to reach out to us. We're here to help!
+
+## Contact Information
+
+### Nataša Đurić
+**Email:** [natasa.djuric@student.um.si](mailto:natasa.djuric@student.um.si)
+
+### Gligor Gligorov
+**Email:** [gligor.gligorov@student.um.si](mailto:gligor.gligorov@student.um.si)
+
+### Teodora Zečević
+**Email:** [teodora.zecevic@student.um.si](mailto:teodora.zecevic@student.um.si)
+
+We strive to respond to all inquiries within 24 hours during business days. Thank you for your patience and understanding.
+
+---
