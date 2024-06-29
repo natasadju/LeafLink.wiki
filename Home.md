@@ -38,8 +38,12 @@ Additionally, LeafLink features an air quality meter and provides information ab
 
 # Technologies Used
 
-- **Project Managment**: Jira
+### Project Management and Hosting
+
+- **Project Management**: Jira
 - **Version Control**: GitHub
+- **Hosting**: Azure
+- **Containerization**: Docker, DockerHub
 
 ### Website
 - **Frontend**: Vite
@@ -47,6 +51,7 @@ Additionally, LeafLink features an air quality meter and provides information ab
 - **Database**: MongoDB
 
 ### Database Manager App
+The whole app is done in Kotlin with the use of these tools and libraries: 
 - **GUI**: The desktop application's GUI is implemented using Jetpack Compose, providing a modern and responsive user interface.
 - **Connection**: The connection between the desktop app and the website or backend is managed using the OkHttp library in Kotlin, ensuring efficient and reliable HTTP communication.
 - **Scraping**: skrape{it} - Used to scrape air quality and pollen data.
@@ -118,14 +123,12 @@ If you have any questions, feedback, or need assistance, please feel free to rea
 
 ## Contact Information
 
-### Nataša Đurić
-**Email:** [natasa.djuric@student.um.si](mailto:natasa.djuric@student.um.si)
+*Emails:* 
+- **Nataša Đurić:** [natasa.djuric@student.um.si](mailto:natasa.djuric@student.um.si)
 
-### Gligor Gligorov
-**Email:** [gligor.gligorov@student.um.si](mailto:gligor.gligorov@student.um.si)
+- **Gligor Gligorov:** [gligor.gligorov@student.um.si](mailto:gligor.gligorov@student.um.si)
 
-### Teodora Zečević
-**Email:** [teodora.zecevic@student.um.si](mailto:teodora.zecevic@student.um.si)
+- **Teodora Zečević:** [teodora.zecevic@student.um.si](mailto:teodora.zecevic@student.um.si)
 
 We strive to respond to all inquiries within 24 hours during business days. Thank you for your patience and understanding.
 
